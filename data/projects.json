@@ -1,6 +1,42 @@
 {
   "featured": [
     {
+      "src": "./image/projects/akwaba.jpeg",
+      "href": "https://akwaba-lyart.vercel.app/",
+      "title": "Akwaba — Chocolats",
+      "desc": "Boutique de chocolats artisanaux ivoiriens : cinq saveurs de la fève à la tablette, coffret cadeau à composer, commandes pro, livraison à Abidjan et paiement Mobile Money.",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "year": "2026"
+    },
+    {
+      "src": "./image/projects/kv-freight.jpeg",
+      "href": "https://transitci-khaki.vercel.app/",
+      "title": "KV Freight — Transit",
+      "desc": "Site d'une agence d'import-export et de transit en Côte d'Ivoire : fret maritime, aérien et routier, douane, entreposage et formulaire de demande de devis.",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "year": "2026"
+    },
+    {
+      "src": "./image/projects/studio-colibri.jpeg",
+      "href": "https://colibri-psi.vercel.app/",
+      "title": "Studio Colibri",
+      "desc": "Vitrine d'un studio créatif d'Abidjan : projets vidéo, bande démo, équipe, services (reels, films de marque, motion design, photo produit) et contact WhatsApp.",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "year": "2026"
+    },
+    {
       "src": "./image/projects/babi-gelato.jpeg",
       "href": "https://babi-gelato.vercel.app/",
       "title": "Babi Gelato",
