@@ -63,11 +63,6 @@
       "title": "BON MIEL"
     },
     {
-      "src": "./image/projects/y-btp-immobilier.jpeg",
-      "href": "https://btp-site.netlify.app",
-      "title": "Y BTP Immobilier"
-    },
-    {
       "src": "./image/projects/vente-voiture-ci.jpeg",
       "href": "https://ventevoitureci.vercel.app/",
       "title": "Vente Voiture CI"
