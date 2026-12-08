@@ -129,6 +129,7 @@ const VISIT_MAIL_KEY = 'c477e384-482a-4348-aceb-d2968f6da2b4';
    projets affichés viennent de data/projects.json, régénéré automatiquement
    par le backend Django à chaque ajout/modification depuis l'admin. ── */
 const PROJECTS_FALLBACK = [
+  { src:'./image/projects/babi-gelato.jpeg', href:'https://babi-gelato.vercel.app/', title:'Babi Gelato', desc:"Site vitrine d'un glacier artisanal d'Abidjan : histoire, parfums, formats en FCFA, événements, livraison et commande via WhatsApp, paiement Mobile Money.", tech:['HTML5','CSS3','JavaScript'], year:'2026' },
   { src:'./image/gestion-financiere.png', href:'https://gestion-finance.infinityfreeapp.com', title:'Gestion Financière', desc:"App complète avec tableau de bord admin, suivi des transactions, notifications temps réel et génération de reçus PDF.", tech:['PHP','MySQL','Tailwind','API REST'], year:'2026' },
   { src:'./image/MIEL.jpeg', href:'https://app-boutique-miel.netlify.app', title:'BON MIEL', desc:"Boutique apicole avec catalogue, panier dynamique et commandes envoyées directement sur WhatsApp, sans serveur.", tech:['HTML5','CSS3','JavaScript','LocalStorage'], year:'2024' },
   { src:'./image/BOUFFE.jpeg', href:'https://ouattaradamitidev-prog.github.io/restaurant/', title:'Dabalie De Babi', desc:"Plateforme street food ivoirienne : catalogue, panier, suivi de commande. Front JS + back PHP / MySQL.", tech:['HTML5','JavaScript','PHP','MySQL'], year:'2024' },

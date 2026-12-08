@@ -1,6 +1,18 @@
 {
   "featured": [
     {
+      "src": "./image/projects/babi-gelato.jpeg",
+      "href": "https://babi-gelato.vercel.app/",
+      "title": "Babi Gelato",
+      "desc": "Site vitrine d'un glacier artisanal d'Abidjan : histoire, parfums, formats en FCFA, événements, livraison et commande via WhatsApp, paiement Mobile Money.",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "year": "2026"
+    },
+    {
       "src": "./image/projects/gestion-financiere.png",
       "href": "https://gestion-finance.infinityfreeapp.com",
       "title": "Gestion Financière",
