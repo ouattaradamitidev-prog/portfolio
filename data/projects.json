@@ -1,6 +1,18 @@
 {
   "featured": [
     {
+      "src": "https://burger-king-site-gamma.vercel.app/assets/gril.webp",
+      "href": "https://burger-king-site-gamma.vercel.app/",
+      "title": "Burger King Cocody (démo)",
+      "desc": "Démo éducative non officielle : un burger qui se monte au scroll, un configurateur pour composer le sien, la carte et les infos pratiques d'un restaurant à Abidjan.",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "year": "2026"
+    },
+    {
       "src": "./image/projects/akwaba.jpeg",
       "href": "https://akwaba-lyart.vercel.app/",
       "title": "Akwaba — Chocolats",
