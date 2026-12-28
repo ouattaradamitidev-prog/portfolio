@@ -163,8 +163,8 @@ const EXPERIENCE = [
 ];
 
 const FORMATION = [
-  { date:'2025–2026', role:'Licence 3 Sciences Informatiques', place:'ITA 2 Plateaux · Abidjan',
-    desc:"React.js, Node.js, conception d'API et sécurité web." },
+  { date:'2025–2026', role:'Licence en Sciences Informatiques, option DASI', place:'ITA 2 Plateaux · Abidjan',
+    desc:"Diplôme obtenu. React.js, Node.js, conception d'API et sécurité web." },
   { date:'2023–2025', role:'Licence 1 & 2 Informatique', place:'ITA 2 Plateaux · Abidjan',
     desc:'Front-end (HTML5, CSS3, JavaScript), back-end PHP / MySQL et algorithmique.' },
   { date:'2023', role:'Baccalauréat série D', place:"Collège Les Orchidées · Abidjan", hidden:true },
