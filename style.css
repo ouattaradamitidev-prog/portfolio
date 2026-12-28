@@ -17,7 +17,7 @@
   --border-2:  rgba(255,255,255,.16);
   --text:      #F4F4F2;
   --text-dim:  #A4A4AC;
-  --text-faint:#6C6C74;
+  --text-faint:#8A8A93;
   --accent:    #C6FF3D;
   --accent-ink:#0A0A0C;
   --accent-soft: rgba(198,255,61,.12);
@@ -1228,3 +1228,5 @@ html.is-loading, html.is-loading body{ overflow:hidden; }
 @keyframes cl-12{ 0%{transform:translateX(0px)} 10%{transform:translateX(0px)} 20%{transform:translateX(-70px)} 30%{transform:translateX(0px)} 40%{transform:translateX(0px)} 50%{transform:translateX(0px)} 60%{transform:translateX(0px)} 70%{transform:translateX(0px)} 80%{transform:translateX(0px)} 90%{transform:translateX(0px)} 100%{transform:translateX(0px)} }
 @keyframes cl-13{ 0%{transform:translateX(0px)} 10%{transform:translateX(70px)} 20%{transform:translateX(0px)} 30%{transform:translateX(0px)} 40%{transform:translateX(70px)} 50%{transform:translateX(0px)} 60%{transform:translateX(0px)} 70%{transform:translateX(70px)} 80%{transform:translateX(0px)} 90%{transform:translateX(0px)} 100%{transform:translateX(0px)} }
 @keyframes cl-14{ 0%{transform:translateX(0px)} 10%{transform:translateX(35px)} 20%{transform:translateX(0px)} 30%{transform:translateX(0px)} 40%{transform:translateX(35px)} 50%{transform:translateX(0px)} 60%{transform:translateX(0px)} 70%{transform:translateX(35px)} 80%{transform:translateX(0px)} 90%{transform:translateX(0px)} 100%{transform:translateX(0px)} }
+
+:where(img){ height:auto; }
