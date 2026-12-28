@@ -18,3 +18,17 @@ dt{font-size:1.2rem}dd{margin:0}
 .projets img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:6px;margin-bottom:8px}
 footer{display:flex;gap:20px;margin-top:48px;border-top:1px solid #34343a}
 @media(max-width:640px){dl div{grid-template-columns:1fr}}
+/* Animations : entrée du titre au chargement, puis réponses aux actions du visiteur */
+.cta,.projets img,.projets a,dl div,footer a,nav a{transition:transform .25s,box-shadow .25s,background-color .25s,object-position 2.5s ease-in-out}
+.cta:hover,.cta:focus-visible{transform:translateY(-3px);box-shadow:0 10px 30px rgba(198,255,61,.25)}
+.cta:active{transform:translateY(0)}
+dl div:hover{background-color:#16161a}
+.projets a{display:block}
+.projets a:hover,.projets a:focus-visible{transform:translateY(-6px)}
+.projets a:hover img,.projets a:focus-visible img{object-position:bottom}
+@keyframes monte{from{transform:translateY(32px)}to{transform:none}}
+@keyframes souligne{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+h1::after{content:"";display:block;width:96px;height:6px;margin-top:20px;background:#C6FF3D;transform-origin:left;animation:souligne .8s .25s cubic-bezier(.2,.7,.2,1) both}
+h1,.intro,.intro+p{animation:monte .7s cubic-bezier(.2,.7,.2,1) both}
+.intro{animation-delay:.08s}.intro+p{animation-delay:.16s}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
