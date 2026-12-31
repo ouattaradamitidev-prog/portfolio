@@ -1,6 +1,20 @@
 {
   "featured": [
     {
+      "src": "./image/projects/vestora.jpeg",
+      "href": "https://vestora-uq02.onrender.com/",
+      "title": "Vestora — Boutique vocale",
+      "desc": "Problème : commander sur mobile demande trop de saisie et la livraison est difficile à prouver. Solution : boutique à commande vocale, paiement mobile money (test), remise validée par QR code. Espaces client, livreur, admin.",
+      "tech": [
+        "Django",
+        "PostgreSQL",
+        "JavaScript",
+        "Web Speech API",
+        "CinetPay"
+      ],
+      "year": "2026"
+    },
+    {
       "src": "https://burger-king-site-gamma.vercel.app/assets/gril.webp",
       "href": "https://burger-king-site-gamma.vercel.app/",
       "title": "Burger King Cocody (démo)",

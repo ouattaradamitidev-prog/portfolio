@@ -136,11 +136,12 @@
     const infoCount = el('span', 'ww-count');
     const infoTitle = el('h3', 'ww-title');
     const infoTags = el('div', 'ww-tags');
+    const infoDesc = el('p', 'ww-desc');
     const infoLink = el('a', 'ww-link');
     infoLink.target = '_blank';
     infoLink.rel = 'noopener noreferrer';
     infoLink.innerHTML = 'Voir le projet <i class="ph ph-arrow-up-right" aria-hidden="true"></i>';
-    info.append(infoCount, infoTitle, infoTags, infoLink);
+    info.append(infoCount, infoTitle, infoDesc, infoTags, infoLink);
 
     const index = el('ol', 'ww-index');
     const indexBtns = items.map((item, i) => {
@@ -207,6 +208,7 @@
       const item = items[i];
       infoCount.textContent = `${pad(i + 1)} / ${pad(count)}`;
       infoTitle.textContent = item.title;
+      infoDesc.textContent = item.desc || '';
       infoTags.textContent = '';
       for (const t of [item.year, ...(item.tech || [])].filter(Boolean)) {
         infoTags.append(el('span', 'tag', t));

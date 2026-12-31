@@ -400,6 +400,9 @@ h1.hero-lines{ margin:0; font-size:inherit; font-weight:inherit; line-height:1.6
 }
 .ww-tags{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:20px; }
 .ww-tags:empty{ display:none; }
+.ww-desc{ font-size:.875rem; line-height:1.55; margin:0 0 14px; max-width:42ch; }
+.ww-desc:empty{ display:none; }
+@media (max-width:700px){ .ww-desc{ font-size:.8125rem; margin-inline:auto; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:7; overflow:hidden; } }
 .ww-link{
   display:inline-flex; align-items:center; gap:8px; pointer-events:auto;
   font-size:.88rem; font-weight:600; color:var(--text);
